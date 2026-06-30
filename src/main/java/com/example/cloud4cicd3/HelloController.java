@@ -13,6 +13,13 @@ public class HelloController {
 
     public String  hi(){
 
-        return  "hi  cicd docker !!!  ^^^ !!! 1215 ";
+        return  "hi  cicd  ^^ ";
+    }
+
+    @ResponseBody
+    @GetMapping("/hi2")
+    public String  hi2(){
+
+        return  "hi2  ^^ ";
     }
 }
